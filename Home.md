@@ -2,8 +2,12 @@
 Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores:
-Radamés Pereira
-Monica Tissiani De Toni Pereira
+<br>Gabriel Bolzan
+<br>Gabriel dos Reis
+<br>Gustavo H. A. Zanella
+<br>Alan Fernando
+<br>Igor de Witt Juncoski
+
 
 # Introdução:
 ## Resumo do Projeto - Descrição textual:
