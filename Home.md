@@ -3,7 +3,7 @@ Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores:
 <b>
- Gabriel Bolzan
+ Gabriel Bolzan (Scrum Master)
 <br>Gabriel dos Reis
 <br>Gustavo H. A. Zanella
 <br>Alan Fernando
