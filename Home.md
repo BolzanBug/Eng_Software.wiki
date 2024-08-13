@@ -2,11 +2,12 @@
 Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores:
+<b>
 <br>Gabriel Bolzan
 <br>Gabriel dos Reis
 <br>Gustavo H. A. Zanella
 <br>Alan Fernando
-<br>Igor de Witt Juncoski
+<br>Igor de Witt Juncoski</b>
 
 
 # Introdução:
