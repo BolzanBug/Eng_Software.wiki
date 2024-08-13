@@ -3,7 +3,7 @@ Roteiro para especificação de requisitos.
 
 # Nome dos desenvolvedores:
 <b>
-<br>Gabriel Bolzan
+ Gabriel Bolzan
 <br>Gabriel dos Reis
 <br>Gustavo H. A. Zanella
 <br>Alan Fernando
